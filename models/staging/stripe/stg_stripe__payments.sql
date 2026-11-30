@@ -9,5 +9,5 @@
         created as payment_created,
         _batched_at
 
-    from RAW.STRIPE.PAYMENTS
+     from {{ source('stripe', 'payments') }}
 

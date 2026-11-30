@@ -1,9 +1,9 @@
 with orders as  (
-    select * from {{ ref ('stg_jaffle_shop__orders' )}}
+    select * from {{ source('jaffle_shop', 'orders') }}
 ),
 
 payments as (
-    select * from {{ ref ('stg_stripe__payments') }}
+    select * from {{ source('stripe', 'payments') }}
 ),
 
 order_payments as (

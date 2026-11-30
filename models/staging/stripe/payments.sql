@@ -7,4 +7,4 @@ select
 	AMOUNT,
 	CREATED,
 	_BATCHED_AT
-from RAW.STRIPE.PAYMENTS
+from {{ source('stripe', 'payments') }}

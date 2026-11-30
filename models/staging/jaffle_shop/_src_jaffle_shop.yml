@@ -18,8 +18,3 @@ sources:
         config:
           freshness: null
 
-  - name: stripe
-    database: raw
-    schema: stripe
-    tables:
-      - name: payments

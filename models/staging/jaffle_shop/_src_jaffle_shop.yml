@@ -2,6 +2,7 @@ sources:
   - name: jaffle_shop
     database: raw  
     schema: jaffle_shop
+    description: A clone of a Postgress application database. 
     config: 
           freshness:
             warn_after:
@@ -13,8 +14,19 @@ sources:
           loaded_at_field: _elt_loaded_at
     tables:
       - name: orders
-
+        description: raw orders data. 
+        columns:
+          - name: id
+            data_tests:
+              - unique
+              - not_null
       - name: customers
+        description: raw customers data. 
         config:
           freshness: null
+        columns:
+          - name: id
+            data_tests:
+              - unique
+              - not_null
 

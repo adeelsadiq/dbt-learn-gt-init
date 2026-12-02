@@ -12,7 +12,8 @@ models:
         data_tests:
           - unique
           - not_null
-      - name: status
+      - name: ORDER_STATUS
+        description: "{{ doc('order_status') }}"
         data_tests:
           - accepted_values:
               arguments:
